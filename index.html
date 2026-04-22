@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Jitesh GYM - premium fitness, membership plans, class booking, trainer profiles, workout tools, and transformation stories.">
+    <title>Jitesh GYM | Build Your Beast Mode</title>
+    <link rel="preload" as="image" href="assets/hero-gym.png">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="loader" id="loader">
+      <div class="loader-mark">JG</div>
+      <p>Jitesh GYM</p>
+    </div>
+
+    <header class="site-header" id="top">
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a href="#home" class="brand" aria-label="Jitesh GYM home">
+          <span class="brand-mark">JG</span>
+          <span>Jitesh GYM</span>
+        </a>
+
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+
+        <div class="nav-links" id="navLinks">
+          <a href="#plans">Plans</a>
+          <a href="#classes">Classes</a>
+          <a href="#trainers">Trainers</a>
+          <a href="#tools">AI Tools</a>
+          <div class="mega-wrap">
+            <button class="mega-button" type="button">More</button>
+            <div class="mega-menu" aria-label="More sections">
+              <a href="#dashboard"><strong>Member Dashboard</strong><span>Attendance, rewards, graphs</span></a>
+              <a href="#gallery"><strong>Transformations</strong><span>Before / after, stories</span></a>
+              <a href="#reviews"><strong>Reviews</strong><span>Ratings and testimonials</span></a>
+              <a href="#shop"><strong>Shop</strong><span>Merch, protein, accessories</span></a>
+              <a href="#blog"><strong>Fitness Blog</strong><span>SEO-ready content</span></a>
+              <a href="#contact"><strong>Contact</strong><span>Map, WhatsApp, inquiry</span></a>
+            </div>
+          </div>
+        </div>
+
+        <form class="search" id="searchForm" role="search">
+          <input id="searchInput" type="search" placeholder="Search classes, plans..." aria-label="Search website">
+          <button class="icon-btn" type="button" id="voiceBtn" aria-label="Voice search">Mic</button>
+        </form>
+
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark or light mode">Sun</button>
+      </nav>
+      <div class="search-results" id="searchResults" aria-live="polite"></div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-media" aria-hidden="true">
+          <img src="assets/hero-gym.png" alt="">
+          <div class="film-grain"></div>
+          <div class="neon-sweep"></div>
+        </div>
+        <div class="hero-content reveal">
+          <div class="logo-animated" aria-label="Animated Jitesh GYM logo">
+            <span>Jitesh</span><span>GYM</span>
+          </div>
+          <p class="eyebrow">Premium fitness club - free website demo</p>
+          <h1>Build Your Beast Mode</h1>
+          <p class="hero-copy">Membership, class booking, trainers, AI diet tools, transformation gallery, reviews, shop, and dashboard in one mobile-first experience.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#plans">ENTER</a>
+            <button class="btn ghost" id="musicToggle" type="button">Music: Off</button>
+          </div>
+          <div class="countdown" aria-label="Offer countdown">
+            <span>New Year Challenge ends in</span>
+            <strong id="countdown">00d 00h 00m 00s</strong>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#plans" aria-label="Scroll to plans">Scroll</a>
+      </section>
+
+      <section class="strip stats reveal">
+        <div><strong>950+</strong><span>Active Members</span></div>
+        <div><strong>32</strong><span>Weekly Classes</span></div>
+        <div><strong>18</strong><span>Certified Coaches</span></div>
+        <div><strong>4.9</strong><span>Member Rating</span></div>
+      </section>
+
+      <section class="section" id="plans">
+        <div class="section-head reveal">
+          <p class="eyebrow">Membership system</p>
+          <h2>Clear Plans, Fast Joining</h2>
+          <p>UPI/cards can be connected later with Razorpay or Cashfree. This free version shows the complete conversion flow.</p>
+        </div>
+        <div class="billing-toggle reveal" role="group" aria-label="Billing type">
+          <button class="active" data-billing="monthly">Monthly</button>
+          <button data-billing="yearly">Yearly</button>
+        </div>
+        <div class="card-grid plans-grid">
+          <article class="plan glass reveal">
+            <span class="tag">Starter</span>
+            <h3>Basic</h3>
+            <p class="price" data-monthly="999" data-yearly="9990">Rs. 999</p>
+            <ul>
+              <li>Gym floor access</li>
+              <li>Locker support</li>
+              <li>Basic workout chart</li>
+            </ul>
+            <button class="btn full buy-plan" data-plan="Basic">Join Basic</button>
+          </article>
+          <article class="plan glass featured reveal">
+            <span class="tag">Best Value</span>
+            <h3>Premium</h3>
+            <p class="price" data-monthly="1899" data-yearly="18990">Rs. 1,899</p>
+            <ul>
+              <li>All classes included</li>
+              <li>Trainer check-ins</li>
+              <li>Diet suggestion access</li>
+            </ul>
+            <button class="btn primary full buy-plan" data-plan="Premium">Join Premium</button>
+          </article>
+          <article class="plan glass reveal">
+            <span class="tag">Elite</span>
+            <h3>Beast</h3>
+            <p class="price" data-monthly="2999" data-yearly="29990">Rs. 2,999</p>
+            <ul>
+              <li>Personal trainer slots</li>
+              <li>Progress dashboard</li>
+              <li>Priority bookings</li>
+            </ul>
+            <button class="btn full buy-plan" data-plan="Beast">Join Beast</button>
+          </article>
+        </div>
+        <div class="coupon-box glass reveal">
+          <label for="coupon">Coupon code</label>
+          <input id="coupon" placeholder="Try BEAST20">
+          <button class="btn" id="applyCoupon">Apply Coupon</button>
+          <span id="couponMessage">Auto-renew option available at checkout.</span>
+        </div>
+      </section>
+
+      <section class="section split" id="classes">
+        <div class="section-head reveal">
+          <p class="eyebrow">Class booking</p>
+          <h2>Book Any Slot In Two Clicks</h2>
+          <p>Real-time schedules can be connected to Google Calendar or a database later. This demo handles selection, reminders, and trainer availability.</p>
+        </div>
+        <div class="schedule glass reveal">
+          <div class="schedule-row">
+            <span>06:00 AM</span><strong>HIIT Blast</strong><em>Rohit - 8 seats</em><button class="book-slot">Book</button>
+          </div>
+          <div class="schedule-row">
+            <span>08:00 AM</span><strong>Strength Lab</strong><em>Neha - 5 seats</em><button class="book-slot">Book</button>
+          </div>
+          <div class="schedule-row">
+            <span>06:30 PM</span><strong>Fat Loss Circuit</strong><em>Arjun - 10 seats</em><button class="book-slot">Book</button>
+          </div>
+          <div class="schedule-row">
+            <span>08:00 PM</span><strong>Mobility Reset</strong><em>Simran - 12 seats</em><button class="book-slot">Book</button>
+          </div>
+        </div>
+        <div class="booking-panel glass reveal">
+          <h3>Free Trial Booking</h3>
+          <form id="trialForm">
+            <input required name="name" placeholder="Your name">
+            <input required name="phone" placeholder="Phone / WhatsApp">
+            <select required name="goal">
+              <option value="">Fitness goal</option>
+              <option>Fat loss</option>
+              <option>Muscle gain</option>
+              <option>Strength</option>
+              <option>Online training</option>
+            </select>
+            <button class="btn primary full" type="submit">Book Free Trial</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="section" id="trainers">
+        <div class="section-head reveal">
+          <p class="eyebrow">Trainer profiles</p>
+          <h2>People Join For Coaches</h2>
+        </div>
+        <div class="card-grid">
+          <article class="trainer glass reveal"><div class="avatar">RK</div><h3>Rohit Kumar</h3><p>Strength coach, certified personal trainer, 7 years experience.</p><span>Muscle gain</span><button class="btn book-trainer">Book Trainer</button></article>
+          <article class="trainer glass reveal"><div class="avatar">NS</div><h3>Neha Sharma</h3><p>Fat loss specialist with habit coaching and women fitness programs.</p><span>Fat loss</span><button class="btn book-trainer">Book Trainer</button></article>
+          <article class="trainer glass reveal"><div class="avatar">AS</div><h3>Arjun Singh</h3><p>Functional training, mobility, sports conditioning, and transformation plans.</p><span>Athletic training</span><button class="btn book-trainer">Book Trainer</button></article>
+        </div>
+      </section>
+
+      <section class="section tools" id="tools">
+        <div class="section-head reveal">
+          <p class="eyebrow">Workout + diet system</p>
+          <h2>AI-Style Fitness Tools</h2>
+        </div>
+        <div class="tool-grid">
+          <article class="glass reveal">
+            <h3>BMI Calculator</h3>
+            <div class="inline-form">
+              <input id="height" type="number" min="80" placeholder="Height cm">
+              <input id="weight" type="number" min="20" placeholder="Weight kg">
+              <button class="btn" id="bmiBtn">Calculate</button>
+            </div>
+            <p class="result" id="bmiResult">Your BMI result appears here.</p>
+          </article>
+          <article class="glass reveal">
+            <h3>AI Diet Suggestion</h3>
+            <select id="dietGoal">
+              <option>Fat loss</option>
+              <option>Muscle gain</option>
+              <option>Maintenance</option>
+            </select>
+            <button class="btn" id="dietBtn">Generate Diet</button>
+            <p class="result" id="dietResult">Choose your goal and generate a plan.</p>
+          </article>
+          <article class="glass reveal">
+            <h3>Workout Generator</h3>
+            <select id="workoutLevel">
+              <option>Beginner</option>
+              <option>Intermediate</option>
+              <option>Advanced</option>
+            </select>
+            <button class="btn" id="workoutBtn">Generate Workout</button>
+            <p class="result" id="workoutResult">Your workout split appears here.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section dashboard" id="dashboard">
+        <div class="section-head reveal">
+          <p class="eyebrow">Member dashboard</p>
+          <h2>Netflix For Fitness</h2>
+        </div>
+        <div class="dash-grid">
+          <div class="glass reveal"><span>Attendance</span><strong>22 / 30</strong><div class="bar"><i style="width:73%"></i></div></div>
+          <div class="glass reveal"><span>Subscription</span><strong>Premium Active</strong><p>Renews on 15 May</p></div>
+          <div class="glass reveal"><span>Rewards</span><strong>1,240 pts</strong><p>Gold badge unlocked</p></div>
+          <div class="glass reveal chart-card"><span>Progress</span><canvas id="progressChart" width="420" height="180"></canvas></div>
+        </div>
+      </section>
+
+      <section class="section" id="gallery">
+        <div class="section-head reveal">
+          <p class="eyebrow">Gallery + transformation</p>
+          <h2>Proof That Converts</h2>
+        </div>
+        <div class="gallery-grid">
+          <article class="story reveal"><span>Before</span><strong>-18 kg</strong><p>Rahul, 16 weeks</p></article>
+          <article class="story reveal"><span>After</span><strong>Lean bulk</strong><p>Aman, 20 weeks</p></article>
+          <article class="story reveal"><span>Video</span><strong>Member story</strong><p>"Energy level double ho gaya."</p></article>
+          <article class="story reveal"><span>Gym</span><strong>Premium floor</strong><p>Machines, weights, cardio zone.</p></article>
+        </div>
+      </section>
+
+      <section class="section reviews" id="reviews">
+        <div class="section-head reveal">
+          <p class="eyebrow">Reviews</p>
+          <h2>Trust Machine</h2>
+        </div>
+        <div class="card-grid">
+          <blockquote class="glass reveal">"Best gym environment. Trainers actually track progress."<cite>Priya - 5/5</cite></blockquote>
+          <blockquote class="glass reveal">"Booking classes online saved so much time."<cite>Vikas - 5/5</cite></blockquote>
+          <blockquote class="glass reveal">"Diet and workout plan made it feel premium."<cite>Nisha - 4.9/5</cite></blockquote>
+        </div>
+      </section>
+
+      <section class="section shop-blog" id="shop">
+        <div class="section-head reveal">
+          <p class="eyebrow">E-commerce</p>
+          <h2>Extra Income Store</h2>
+        </div>
+        <div class="product-row">
+          <article class="product glass reveal"><span>Protein</span><h3>Whey Stack</h3><p>Rs. 2,499</p><button class="btn">Add</button></article>
+          <article class="product glass reveal"><span>Merch</span><h3>Beast Tee</h3><p>Rs. 799</p><button class="btn">Add</button></article>
+          <article class="product glass reveal"><span>Gear</span><h3>Lifting Gloves</h3><p>Rs. 499</p><button class="btn">Add</button></article>
+        </div>
+      </section>
+
+      <section class="section blog" id="blog">
+        <div class="section-head reveal">
+          <p class="eyebrow">SEO blog</p>
+          <h2>Free Traffic Content</h2>
+        </div>
+        <div class="blog-list">
+          <a class="glass reveal" href="#contact">Fat loss tips for beginners</a>
+          <a class="glass reveal" href="#contact">Budget muscle gain diet plan</a>
+          <a class="glass reveal" href="#contact">Gym myths that stop progress</a>
+          <a class="glass reveal" href="#contact">Best weekly workout split</a>
+        </div>
+      </section>
+
+      <section class="section online">
+        <div class="section-head reveal">
+          <p class="eyebrow">Live classes + gamification</p>
+          <h2>Future Ready Fitness</h2>
+        </div>
+        <div class="feature-grid">
+          <div class="glass reveal"><h3>Live Online Training</h3><p>Zoom links, paid sessions, recorded workouts.</p></div>
+          <div class="glass reveal"><h3>Voice Coach</h3><p>Browser voice search is ready; voice coaching can connect to an AI API later.</p></div>
+          <div class="glass reveal"><h3>Badges + Leaderboard</h3><p>Streaks, points, weekly champions, rewards.</p></div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="section-head reveal">
+          <p class="eyebrow">Location + contact</p>
+          <h2>Bring Members To The Door</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="map glass reveal">
+            <iframe title="Google Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=New%20Delhi%20gym&output=embed"></iframe>
+          </div>
+          <form class="glass reveal" id="inquiryForm">
+            <input required placeholder="Name">
+            <input required placeholder="Phone">
+            <textarea required placeholder="Message"></textarea>
+            <button class="btn primary full" type="submit">Send Inquiry</button>
+            <div class="quick-actions">
+              <a class="btn" href="tel:+919999999999">Call</a>
+              <a class="btn" href="https://wa.me/919999999999?text=Hi%20Jitesh%20GYM%2C%20I%20want%20to%20join" target="_blank" rel="noreferrer">WhatsApp</a>
+            </div>
+            <p class="timing">Open daily: 5 AM - 11 PM</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
